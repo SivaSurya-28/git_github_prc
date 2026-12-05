@@ -1,6 +1,10 @@
 a
+<<<<<<< HEAD
 b
 siva
 surya
 kiran
 teja
+=======
+
+>>>>>>> 9dd7794 (main 1)
