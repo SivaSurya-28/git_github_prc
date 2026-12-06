@@ -1,4 +1,1 @@
-git
-github
-linux
-shell
+everything is fine 
