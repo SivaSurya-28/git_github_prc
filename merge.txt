@@ -3,3 +3,5 @@ shell
 git
 github
 
+jenkins
+dockers
